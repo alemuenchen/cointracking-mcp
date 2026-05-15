@@ -1,0 +1,62 @@
+{
+  "name": "cointracking-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing the CoinTracking API as read-only tools (trades, balances, historical summaries, gains) for Claude Desktop, Claude Code, Cowork, and other MCP clients.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cointracking-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "run.sh",
+    "setup-keychain.sh",
+    ".env.example",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cointracking",
+    "crypto",
+    "cryptocurrency",
+    "portfolio",
+    "tax",
+    "claude",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "author": "Alessandro Melazzini",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alemuenchen/cointracking-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alemuenchen/cointracking-mcp/issues"
+  },
+  "homepage": "https://github.com/alemuenchen/cointracking-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
