@@ -4,6 +4,12 @@ An MCP (Model Context Protocol) server that exposes the [CoinTracking](https://c
 
 It gives Claude direct, read-only access to your full crypto history (trades, deposits, withdrawals, staking, DeFi, airdrops, mining, etc.) so you can do portfolio analysis, reporting, and tax planning by simply asking.
 
+## Disclaimer
+
+This is an **unofficial, independent** project. It is not affiliated with, authorized by, endorsed by, or connected to CoinTracking (CoinTracking GmbH) in any way. The name "CoinTracking" is used only descriptively, to identify the API this connector integrates with (nominative use); no logos or trademarks are included.
+
+Use of the CoinTracking API through this connector is subject to CoinTracking's own terms of service and remains the sole responsibility of each user. The software is provided "as is" under the [MIT License](./LICENSE), without warranty of any kind.
+
 ## Tools
 
 All tools are read-only (`readOnlyHint: true`) and prefixed with `cointracking_`:
